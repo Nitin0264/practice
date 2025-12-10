@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+  
+.flex
+  {
+    display: flex;
+  }
+.container
+{
+    height: 700px;
+    width: 1200px;
+    border: none;
+    border-radius: 30px;
+    background-color: aqua;
+    gap: 30px;
+   padding: 20px;
+}
+.box
+{
+    height: 200px;
+    width: 200px;
+    background-color: salmon;
+}
+.box:hover{
+    background-color: brown;
+    border: none;
+    border-radius: 30px;
+    transition: 1s ease-in-out 1s all;
+}
+.box2
+{
+    
+    height: 200px;
+    width: 200px;
+    background-color: salmon;
+    border-radius: 20px;
+    transform: scale(1);
+    transition: 1s all linear(0 0%, 0.22 2.1%, 0.86 6.5%, 1.11 8.6%, 1.3 10.7%, 1.35 11.8%, 1.37 12.9%, 1.37 13.7%, 1.36 14.5%, 1.32 16.2%, 1.03 21.8%, 0.94 24%, 0.89 25.9%, 0.88 26.85%, 0.87 27.8%, 0.87 29.25%, 0.88 30.7%, 0.91 32.4%, 0.98 36.4%, 1.01 38.3%, 1.04 40.5%, 1.05 42.7%, 1.05 44.1%, 1.04 45.7%, 1 53.3%, 0.99 55.4%, 0.98 57.5%, 0.99 60.7%, 1 68.1%, 1.01 72.2%, 1 86.7%, 1 100%) 0.3s;
+
+}
+.box2:hover{
+    background-color: brown;
+    border:solid 1px rgba(0, 0, 0, 0.747);
+     transform: rotate(20deg);
+     transform: scale(1.5);
+        
+    }
+.box3
+{
+ 
+    height: 200px;
+    width: 200px;
+    background-color: salmon;
+    transform: scale(1);
+    transition: 10ms ease-in-out  1s all;
+}
+.box3:hover{
+background-color: blueviolet;
+border-radius:30px;
+transform: scale3d(1.25);
+}
+.box4
+{ 
+    height: 200px;
+    width: 200px;
+    background-color: salmon;
+    transform:scale(1);
+}
+.box4:active
+{
+    background-color:red;
+    height: 50%;
+    width: 50%;
+    border-radius: 50%;
+    transform: scale(1);
+}
+
+.box4:hover{
+    background-color: red;
+       height: 50%;
+    width: 50%;
+    border-radius: 50%;
+    transform: scale(1.1);
+    transition: 1s all linear 1s;
+}
+</style>
+
+</head>
+<body>
+
+ <div class="container flex">
+   <div class="box"></div>
+   <div class="box2"></div>
+   <div class="box3"></div>
+   <div class="box4"></div>
+
+    
+</body>
+</html>
